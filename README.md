@@ -106,6 +106,8 @@ Users can explore the dashboard through interactive slicers and filters, includi
 - Payment method
 
 Selecting a filter dynamically updates the relevant dashboard visuals.
+<img width="1492" height="1604" alt="image" src="https://github.com/user-attachments/assets/a0d446c6-d49a-40bf-b96f-5cc5380feb9f" />
+
 
 ## Limitations
 
